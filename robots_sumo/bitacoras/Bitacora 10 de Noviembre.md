@@ -38,3 +38,4 @@ Integrante: Brandon Sasso
 Tarea realizada: Chequear los códigos.
 Integrante: Matías Sánchez
 Tarea realizada: Últimos retoques.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e08fd96c-f62a-446d-81b1-abacb908f2c9" />
