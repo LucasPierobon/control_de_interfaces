@@ -57,3 +57,4 @@ Integrante: Joaquín Toledo
 Tarea realizada: Investigó cómo se usa el módulo WiFi de la Pico W.
 Integrante: Matías Sánchez
 Tarea realizada: Investigó qué problemas se nos pueden llegar a presentar durante el proyecto.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/e22fc63b-a7c7-4a58-91a4-9e2dd7003aec" />
