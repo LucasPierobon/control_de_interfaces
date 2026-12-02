@@ -51,3 +51,5 @@ Tarea realizada: Desarrollo del código y conexión de los motores al puente H.
 
 Integrante: Toledo Joaquín
 Tarea realizada: Desarrollo del código y conexión de los motores al puente H.
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/9d916f06-c1f7-4dbd-9e5e-d1be05a62017" />
+
